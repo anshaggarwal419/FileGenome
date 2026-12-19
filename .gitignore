@@ -1,0 +1,78 @@
+# Local scan history, fingerprints and generated runtime data
+/database/*
+!/database/.gitkeep
+!/database/*.sql
+!/database/README.md
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db3
+*.db3-*
+*.log
+*.dmp
+
+# C++ builds, generated binaries and CMake artifacts
+/build/
+/build-*/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+*.so
+*.dylib
+
+# Python environments and caches
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Frontend dependencies and generated bundles
+node_modules/
+/frontend/dist/
+/frontend/.vite/
+# Keep /frontend/build/icon.ico and icon.png as source assets.
+
+# Installer staging, generated distributions and archives
+/release/
+/packaging/_filegenome_stage/
+*.blockmap
+*.zip
+*.7z
+*.tar.gz
+
+# Environment variables, secrets and signing certificates
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+
+# Machine-specific configuration and temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.swp

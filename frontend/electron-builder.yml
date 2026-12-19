@@ -1,0 +1,25 @@
+appId: com.filegenome.desktop
+productName: FileGenome
+directories:
+  output: ../release
+files:
+  - electron/**/*
+  - package.json
+extraResources:
+  - from: ../packaging/_filegenome_stage
+    to: filegenome
+    filter:
+      - "**/*"
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+nsis:
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  artifactName: FileGenome-Setup-${version}-${arch}.${ext}
