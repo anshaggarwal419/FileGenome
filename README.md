@@ -6,6 +6,23 @@ FileGenome is a read-only desktop application for understanding disk usage, find
 
 > This is a personal software engineering project. Scans run locally; file metadata and fingerprints are stored locally in SQLite. The application reports possible storage savings but does not automatically delete or move files.
 
+## Application Preview
+
+### Storage Dashboard
+![Dashboard](docs/screenshots/overview.png)
+
+### File Explorer
+![File Explorer](docs/screenshots/file-explorer.png)
+
+### Exact Duplicate Detection
+![Duplicates](docs/screenshots/duplicates.png)
+
+### Similar Image Detection
+![Similar Images](docs/screenshots/similar-images.png)
+
+### File Relationship Graph
+![Relationships](docs/screenshots/relationships.png)
+
 ## Features
 
 | Feature | Approach |
