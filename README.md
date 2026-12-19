@@ -182,6 +182,7 @@ The installed application uses a separate writable user-data database, not the d
 - Large similarity result sets may be capped for persisted details, so graph families reflect the stored edges.
 - The API listens on loopback and is not an authenticated public web service.
 - The Windows installer is unsigned. Review runtime and development dependencies, bundled third-party licenses, and signing before distributing binaries. Clean-machine and format-coverage testing remain important.
+- Known vulnerabilities remain in the development and installer-building dependency chain. The production npm dependency audit currently reports zero findings, but a complete security assessment and installer signing are pending.
 
 ## Technology stack
 
